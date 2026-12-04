@@ -2,8 +2,8 @@
 # fills in the version and the sha256 of the release zip and pushes the result
 # to paxel/homebrew-tap as Casks/multigit.rb. Do not edit it there by hand.
 cask "multigit" do
-  version "0.7.0"
-  sha256 "69255fa76493b21151cb0b5ee4b8693105fc7bf9cc9a2a07ea4d052c121d6baf"
+  version "0.8.0"
+  sha256 "78968ba606fe12623512286e9792022cc2068f1284fb7fcd7d13035a2d513373"
 
   url "https://github.com/paxel/multigit/releases/download/v#{version}/multigit-#{version}-macos-universal.zip"
   name "multigit"
