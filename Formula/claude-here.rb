@@ -5,28 +5,28 @@
 class ClaudeHere < Formula
   desc "Run Claude Code in a project-scoped Docker sandbox with enforced git modes"
   homepage "https://github.com/paxel/claude-here"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/paxel/claude-here/releases/download/v0.8.0/claude_here-v0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "239e1d183d5b52728853a232ca64f9826a212d0c4bed0126c88e1a00035dd775"
+      url "https://github.com/paxel/claude-here/releases/download/v0.9.0/claude_here-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "49ef919c168713744ea84a95398a6eaa5b74f87f7a1a0c83a1420610426eff83"
     end
     on_intel do
-      url "https://github.com/paxel/claude-here/releases/download/v0.8.0/claude_here-v0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8b60f23d1ffb34090052dc0baef6c29ecfd203358ac2e5138cd58c87fd766492"
+      url "https://github.com/paxel/claude-here/releases/download/v0.9.0/claude_here-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a9a5c22261070b86b4d29c30337d501aa6a158b4c752ea3e46c3bbf525be0228"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/paxel/claude-here/releases/download/v0.8.0/claude_here-v0.8.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "713f3869251990f6c5f7a28ce2e1a9fe3b2acf4fa8e0f5bbd9f3fa7ef5e4a925"
+      url "https://github.com/paxel/claude-here/releases/download/v0.9.0/claude_here-v0.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "77eca317df1a3cf95e32692656bead5e78d4aa50f36bcc7a405f1c14e4c524c9"
     end
     on_intel do
-      url "https://github.com/paxel/claude-here/releases/download/v0.8.0/claude_here-v0.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "31f4052219c0387e8d67fcc7d4077c067dfd49068450fdbc5b0a541fd8922c21"
+      url "https://github.com/paxel/claude-here/releases/download/v0.9.0/claude_here-v0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "88f7af443c84864cbfb4768baac486360558898dd84b28c4338cc269f28f52f0"
     end
   end
 
