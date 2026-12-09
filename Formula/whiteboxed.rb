@@ -4,22 +4,22 @@
 class Whiteboxed < Formula
   desc "WYSIWYG editor for arc42 building-block views"
   homepage "https://github.com/paxel/whiteboxed"
-  version "0.6.3"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/paxel/whiteboxed/releases/download/v0.6.3/whiteboxed-0.6.3-macos-arm64.tar.gz"
-      sha256 "764e651334f999319e7143bdb7031d953505f06d04e28acc1433dbf7ba0bd4a7"
+      url "https://github.com/paxel/whiteboxed/releases/download/v0.7.0/whiteboxed-0.7.0-macos-arm64.tar.gz"
+      sha256 "9a0365eb76cfe858109555d40e645b7619f0b370e91bb8cd17fd6ef3a1c59e24"
     else
-      url "https://github.com/paxel/whiteboxed/releases/download/v0.6.3/whiteboxed-0.6.3-macos-x86_64.tar.gz"
-      sha256 "62cb359428b1e310c4302bcb832f6cb28930d8f5a6360f015130b0c3c12c48e5"
+      url "https://github.com/paxel/whiteboxed/releases/download/v0.7.0/whiteboxed-0.7.0-macos-x86_64.tar.gz"
+      sha256 "303876b460c834ce340c7ddc26fac6393ff57708b1061aeda2f27bb852dfac30"
     end
   end
 
   on_linux do
-    url "https://github.com/paxel/whiteboxed/releases/download/v0.6.3/whiteboxed-0.6.3-linux-x86_64.tar.gz"
-    sha256 "89b94447e535c750b48999e46fde0cd4f7a28a4637d210ec95f5d1cd41ac9102"
+    url "https://github.com/paxel/whiteboxed/releases/download/v0.7.0/whiteboxed-0.7.0-linux-x86_64.tar.gz"
+    sha256 "5f2ae8086eb06958adc33f9a01d5c890f6ced5d9a70ad57c90c2408d95de1933"
   end
 
   def install
