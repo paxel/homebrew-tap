@@ -1,6 +1,6 @@
 cask "pixpixpix" do
-  version "0.5.0"
-  sha256 "fbf0b6833c09da5ed13c2e3154c4ce151198afca0b7c18f3b7c8d4c161cbcbae"
+  version "0.6.0"
+  sha256 "c49e6f20734d0c3e26266d92ffd97d0b7ed4780f49411ddac3c2a1e177e242c8"
 
   url "https://github.com/paxel/pixpixpix/releases/download/v#{version}/pixpixpix-#{version}-macos-arm64-app.zip"
   name "pixpixpix"

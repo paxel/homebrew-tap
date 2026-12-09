@@ -1,18 +1,18 @@
 class Pixpixpix < Formula
   desc "Fast keyboard-first image and video viewer"
   homepage "https://github.com/paxel/pixpixpix"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   depends_on :linux
 
   on_arm do
     url "https://github.com/paxel/pixpixpix/releases/download/v#{version}/pixpixpix-#{version}-linux-aarch64.tar.gz"
-    sha256 "1ab1d898ae4553afa83e1905ba6a41470737e82021ea73ead4eababa1a4b7267"
+    sha256 "227f1e3bbd2c5bb17ee23724d945aeee6df328d7dde76f3dbe51e905624ec805"
   end
   on_intel do
     url "https://github.com/paxel/pixpixpix/releases/download/v#{version}/pixpixpix-#{version}-linux-x86_64.tar.gz"
-    sha256 "b49ebb3f697abc817a86085cdc03e5791824bbf8dbdd3197d6e7a6be40d38222"
+    sha256 "7d12b616eca7bce47a6085906c7ecff92be86556cec97cc1863c12f2b35d3346"
   end
 
   def install
