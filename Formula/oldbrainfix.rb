@@ -1,18 +1,18 @@
 class Oldbrainfix < Formula
   desc "Capture a thought in seconds, get nagged until it is sorted or done"
   homepage "https://github.com/paxel/oldbrainfix"
-  version "1.0.1"
+  version "1.1.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on :linux
 
   on_arm do
     url "https://github.com/paxel/oldbrainfix/releases/download/v#{version}/oldbrainfix-#{version}-linux-arm64.tar.gz"
-    sha256 "c8a3a519aec5f64fed309498536047d35e5b5ad3f1e4b7088f5ee389de93c5e5"
+    sha256 "53fba25ef302ca9466ba0636181aba776da40b36ee5c4b035d67d1605ca2deec"
   end
   on_intel do
     url "https://github.com/paxel/oldbrainfix/releases/download/v#{version}/oldbrainfix-#{version}-linux-x86_64.tar.gz"
-    sha256 "d2b11c8632db5db133580adfa9518d97791397ed41d8e749332ce69f4fee2dc3"
+    sha256 "111339d2c943b9a297664d863103d0db06015c9667196a9c46f1ef5cad15d1e5"
   end
 
   def install
