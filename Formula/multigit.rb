@@ -4,9 +4,9 @@
 class Multigit < Formula
   desc "Desktop dashboard for many git repositories"
   homepage "https://github.com/paxel/multigit"
-  url "https://github.com/paxel/multigit/releases/download/v1.0.0/multigit-1.0.0-x86_64-linux.tar.gz"
-  version "1.0.0"
-  sha256 "cff3ce744f9dd7141c81ac81de2638ee5c10413333d39daeddb3bed529a8f6e0"
+  url "https://github.com/paxel/multigit/releases/download/v1.1.0/multigit-1.1.0-x86_64-linux.tar.gz"
+  version "1.1.0"
+  sha256 "4fcf59a778d0fba1aced8b940100e46401a5ce643773718ec33fa0fc362f8f2c"
   license "MIT"
 
   # macOS gets the app through the cask of the same name.
