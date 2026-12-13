@@ -4,17 +4,17 @@
 class LazySvn < Formula
   desc "Lazygit-style terminal UI for Subversion"
   homepage "https://github.com/paxel/lazy-svn"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
-    url "https://github.com/paxel/lazy-svn/releases/download/v0.2.0/lazysvn-0.2.0-macos-universal.tar.gz"
-    sha256 "d93fa937e1c063bfb575ced8411c72dc615aea0a81630a08bc65e548e47f8a63"
+    url "https://github.com/paxel/lazy-svn/releases/download/v0.3.0/lazysvn-0.3.0-macos-universal.tar.gz"
+    sha256 "2c1739adb1e304876e5818a6ad88e78932dd627eac930c2c961644d8d94886ef"
   end
 
   on_linux do
-    url "https://github.com/paxel/lazy-svn/releases/download/v0.2.0/lazysvn-0.2.0-x86_64-linux.tar.gz"
-    sha256 "6c75a70442c3a584c00724f429fbc64e971b74a6230b9f070f493edfcdc464e8"
+    url "https://github.com/paxel/lazy-svn/releases/download/v0.3.0/lazysvn-0.3.0-x86_64-linux.tar.gz"
+    sha256 "640e39add765ae0fda7e9cc498dae0057800a2ac1747efb071565bb82f8584b0"
     depends_on arch: :x86_64
   end
 
