@@ -1,18 +1,18 @@
 class Pixpixpix < Formula
   desc "Fast keyboard-first image and video viewer"
   homepage "https://github.com/paxel/pixpixpix"
-  version "0.6.0"
+  version "1.0.0"
   license "MIT"
 
   depends_on :linux
 
   on_arm do
     url "https://github.com/paxel/pixpixpix/releases/download/v#{version}/pixpixpix-#{version}-linux-aarch64.tar.gz"
-    sha256 "227f1e3bbd2c5bb17ee23724d945aeee6df328d7dde76f3dbe51e905624ec805"
+    sha256 "f455981d71eecfdf9df88fc3fadc597a2638cd3fe489f46c5386aea7aa2fbcdd"
   end
   on_intel do
     url "https://github.com/paxel/pixpixpix/releases/download/v#{version}/pixpixpix-#{version}-linux-x86_64.tar.gz"
-    sha256 "7d12b616eca7bce47a6085906c7ecff92be86556cec97cc1863c12f2b35d3346"
+    sha256 "e95de3ade0e29f285a8c04ce3b9d70ef62b2b334acfcc41fd77c4e67e07ae43f"
   end
 
   def install
@@ -60,14 +60,14 @@ class Pixpixpix < Formula
     <<~EOS
       pixpixpix loads some libraries from your distribution on first need:
       libturbojpeg for lossless JPEG turns, libheif for HEIC/HEIF and AVIF,
-      libmpv for videos. To install them:
+      libmpv for videos, libarchive for archives. To install them:
 
         Fedora:
-          sudo dnf install mpv-libs libheif turbojpeg
+          sudo dnf install mpv-libs libheif turbojpeg libarchive
         Debian, Ubuntu:
-          sudo apt install libmpv2 libheif1 libheif-plugin-libde265 libheif-plugin-dav1d libturbojpeg
+          sudo apt install libmpv2 libheif1 libheif-plugin-libde265 libheif-plugin-dav1d libturbojpeg libarchive13t64
         Arch:
-          sudo pacman -S mpv libheif libjpeg-turbo
+          sudo pacman -S mpv libheif libjpeg-turbo libarchive
 
       The install puts pixpixpix into your application menu and into "Open with"
       for images and videos, under ~/.local/share; it never becomes the default app.
