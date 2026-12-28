@@ -1,18 +1,18 @@
 class Catlog < Formula
   desc "Local-first catalog for foster cats - no server, no account"
-  homepage "https://github.com/paxel/catlog"
-  version "2.5.0"
+  homepage "https://github.com/paxel/cat-a-log"
+  version "2.7.0"
   license any_of: ["Apache-2.0", "MIT"]
 
   depends_on :linux
 
   on_arm do
-    url "https://github.com/paxel/catlog/releases/download/v#{version}/catlog-#{version}-linux-arm64.tar.gz"
-    sha256 "dff2322f115eb365b1cc4f278c3a2b67cb004a82499d5a3230fee15e0c644764"
+    url "https://github.com/paxel/cat-a-log/releases/download/v#{version}/catlog-#{version}-linux-arm64.tar.gz"
+    sha256 "cabec246e582fcd5859fd5d338af8238172f3d287e1ea086752851d69b17853a"
   end
   on_intel do
-    url "https://github.com/paxel/catlog/releases/download/v#{version}/catlog-#{version}-linux-x86_64.tar.gz"
-    sha256 "42464a9a984a9aeaa5245c4d6fbbb921361ece949921c32662f4d3e1b04fade4"
+    url "https://github.com/paxel/cat-a-log/releases/download/v#{version}/catlog-#{version}-linux-x86_64.tar.gz"
+    sha256 "1891cf5cb171155e284e39a60f8b876e28172e555779100b493af108dc225a70"
   end
 
   def install

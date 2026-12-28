@@ -1,14 +1,14 @@
 cask "catlog" do
-  version "2.5.0"
+  version "2.7.0"
 
   arch arm: "arm64", intel: "x86_64"
-  sha256 arm:   "f5d10579d48e22cab6d87abcf410776ed9cefd2bf9a9ee6e80a71083fae03300",
-         intel: "b45d68116f0b2e22f8122b37e2280e9cb8cea6b654968b344f8d58b362ad77d2"
+  sha256 arm:   "14687fa3b9e8beda00042a843545a919736d15480aa3dd5b0289fafc5358d967",
+         intel: "affc6a5ccfa3cda7ca9917dc1ff77fc4969a935291308a37d05cb4180325b552"
 
-  url "https://github.com/paxel/catlog/releases/download/v#{version}/catlog-#{version}-macos-#{arch}.dmg"
+  url "https://github.com/paxel/cat-a-log/releases/download/v#{version}/catlog-#{version}-macos-#{arch}.dmg"
   name "cat(a)log"
   desc "Local-first catalog for foster cats — no server, no account"
-  homepage "https://github.com/paxel/catlog"
+  homepage "https://github.com/paxel/cat-a-log"
 
   app "catlog.app"
 
