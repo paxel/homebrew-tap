@@ -1,9 +1,9 @@
 cask "oldbrainfix" do
-  version "1.3.2"
+  version "1.3.3"
 
   arch arm: "arm64", intel: "x86_64"
-  sha256 arm:   "92b994ff5a5b935f5c9613140ee8b9beef4a3f5e36d2dfee8a33a5ad0407bd6f",
-         intel: "481c533fbe2583bdf2d23df7551a35ccd17fcff942ea997d4fbf1118a3ab9249"
+  sha256 arm:   "760287f47a6b5e0409948da92d81ecf03991b8384848f2d1be6c5bdf0b632c88",
+         intel: "c5c0e5d87e7737aebbc3ffa6d033b1d6c1f5dcec8bcfa15726259f8a56b85bbb"
 
   url "https://github.com/paxel/oldbrainfix/releases/download/v#{version}/oldbrainfix-#{version}-macos-#{arch}.dmg"
   name "Old Brain Fix"
